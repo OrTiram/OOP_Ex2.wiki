@@ -97,11 +97,10 @@ here we "make it real". and you can see the graph on your eyes.
 the class allowed to display a graph, save it, run algorithms on it, and display the results.
 
 we did functions like: print graph, add edge, add node and more.
-
 let us show you a Graph GUI example:
-
-
-
-
+![](https://github.com/OrTiram/OOP_Ex2/blob/master/wiki_images1/graph.png)
 
 After that all, you have to read about the game. and than- let's play and have fun!!
+
+![](https://github.com/OrTiram/OOP_Ex2/blob/master/wiki_images1/Scr.png)
+
