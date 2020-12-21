@@ -1,4 +1,3 @@
-How to play our game?
 
 **Hello user,**
 
